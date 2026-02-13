@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Batman filme 2022</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <header>
+        <img id="logo" src="./imagens/OIP.jpg">
+        <nav>
+       <ul>
+                <a href="./index.html">
+                    <li>Home</li>
+                </a>
+                <a href="./contact.html">
+                    <li>Contato</li>
+                </a>
+                <a href="./fotos.html">
+                    <li>fotos</li>
+                </a>
+                <a href="./coments.html">
+                    <li>comentários</li>
+                </a>
+            </ul>
+        </nav>
+    </header> 
+
+    <main>
+       <div class="form-container">
+            <h1>Fale Conosco</h1>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" required/>
+                </div>
+       
+       
+            <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required/>
+            </div>
+
+            <div class="form-group">
+                <label for="assunto">Assunto</label>
+                    <select id="assunto" name="assunto">
+                    <option value="duvida">Dúvida sobre o ingresso</option>
+                    <option value="problema">Relatar Problema</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="mensagem">Escreva uma Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+            </div>
+
+             <button type="submit">Enviar Mensagem</button>
+             </form>
+        </div>
+
+       
+    </main>
+
+    <footer>
+        <img style="object-fit:contain;" id="logo" src="./imagens/OIP.jpg">
+        <span>Todos os direitos reservado ©</span>
+        <span>Desenvolvido por: Luiz Fernando</span>
+    </footer>
+</body>
+</html>
